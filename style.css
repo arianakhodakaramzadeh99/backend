@@ -1,0 +1,231 @@
+
+.v{
+padding: 100px;
+
+}
+.h{  
+display: flex;
+width: 780px;
+background-color: #F1F0F6;
+}
+.v3 button {
+    background-color:#FF60A3 ;
+}
+.v5{
+width: 18px;
+height: 34px;
+background-color: #e5dcdc ;width: 64px; height: 64px;
+top: 7px;
+left: 14.6px;
+border-radius: 8px;
+}
+.v6{
+background-color: #e5dcdc;
+}
+.v7{ 
+background-color: #e5dcdc;
+}
+.v8{
+background-color: #e5dcdc;
+}
+.v9{
+background-color: #e5dcdc;
+}
+.f1{
+     position: relative;
+     top: -40px;
+     left: 80px;
+     color: #918383;
+
+}
+.f2{
+    position: relative;
+    top: -40px;
+    left: 200px;
+    color: #918383;
+
+}
+.f3{
+    position: relative;
+    top: -20px;
+}
+.p1{
+background-color: white;
+}
+.p3{
+width: 34px;
+height: 34px;
+background-color: #e5dcdc;
+border-radius: 8px;
+top: 7px;
+left: 7px;
+}
+.p4{
+color: #918383;
+position: relative;
+top: -40px;
+left: 55px;
+}
+.p5{
+background-color: #e5dcdc;
+}
+.p6{
+background-color: #e5dcdc;
+}
+.p7{
+background-color: #e5dcdc;
+}
+.p8{ 
+background-color: #e5dcdc;
+}
+.a1{
+position: relative;
+top: -20px;
+
+}
+.k1{
+    position: relative;
+    top: -40px;
+    left: 200px;
+    color: #918383;
+}
+.k3{
+    position: relative;
+    top: -20px;
+    left: 55px;
+    color: #918383;
+}
+.k4{
+    background-color: #e5dcdc;
+}
+.k5{
+    background-color: #e5dcdc;
+}
+.k6{
+    background-color: #e5dcdc;
+}
+.k7{ 
+   background-color: #e5dcdc; 
+}
+.k8{
+position: relative;
+top: 50px;
+
+}
+.a3{
+    position: relative;
+    top: -20px;
+}
+.a4{
+position: relative;
+top: 20px;
+left: 200px;
+color: #918383;
+}
+.a2{
+
+    background-color: #e5dcdc ; width: 64px; height: 64px;
+    border-radius: 8px;
+    width: 40px;
+    height: 34px;
+    top: 7px;
+    left: 41px;
+}
+.q1{ 
+position: relative;
+top: 20px;
+background-color: #e5dcdc; width: 64px; height: 64px;
+border-radius: 8px;
+width: 27px; height: 34px; 
+}
+.q2{
+    position: relative;
+    top: 20px;
+}
+.q3{
+    position: relative;
+    color: #918383;
+    left: 40px;
+    top: -17px;
+}
+.q4{background-color: #e5dcdc;
+position: relative;
+top: -10px;
+}
+.q5{ background-color: #e5dcdc;
+position: relative;
+top: -10px;}
+.q6{ background-color: #e5dcdc;
+position: relative;
+top: -10px;}
+.q7{ position: relative;
+top: 20px;}
+.q8{
+    color: #918383;
+    position: relative;
+    top: -40px;
+    left: 215px;
+}
+.w1{
+width: 34px;
+height: 14px;
+position: relative;
+top: 17px;
+left: 7px;
+background-color: #e5dcdc; width: 64px; height: 64px;
+border-radius: 8px;
+}
+.w2{
+position: relative;
+top: -20px;
+left: 80px;
+    color: #918383;
+}
+.w4{
+    background-color: #e5dcdc;
+    top: -30px;
+}
+.w5{ 
+    background-color: #e5dcdc;
+    top: -30px;
+}
+.w6{
+    background-color: #e5dcdc;
+    top: -30px;
+}
+.w8{
+position: relative;
+top: -40px;
+left: 170px;
+    color: #918383;
+}
+.w9{
+
+   background-color: #e5dcdc; 
+   width: 64px;
+   height: 64px;
+   border-radius: 8px;
+}
+.e1{
+color: #918383;
+position: relative;
+top: -40px;
+left: 70px;
+}
+.e2{ background-color: #e5dcdc;
+position: relative;
+top: -10px;}
+.e3{ background-color: #e5dcdc;
+position: relative;
+top: -10px;}
+.e4{ background-color: #e5dcdc;
+position: relative;
+top: -10px;}
+.e5{ background-color: #e5dcdc;
+position: relative;
+top: -10px;}
+.e7{color: #918383;
+position: relative;
+top: -40px;
+left: 170px;
+}
